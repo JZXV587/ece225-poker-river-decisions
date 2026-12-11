@@ -1,0 +1,135 @@
+{
+  "river_bets_all": 2210918,
+  "river_bets_kept": 2138453,
+  "share_kept": 0.9672240218768855,
+  "calls_all": 808928,
+  "calls_with_outcome": 630441,
+  "outcome_by_source": {
+    "showdown": 561581,
+    "winnings": 68860
+  },
+  "evaluator_checked": 106229,
+  "evaluator_agree": 105105,
+  "evaluator_disagree_by_site": {
+    "PartyPoker": 1124
+  },
+  "evaluator_disagree_true_ties": 1115,
+  "players_deciding": 193731,
+  "players_betting": 198138,
+  "response_share": {
+    "fold": 0.5264197997337328,
+    "call": 0.3782771938405941,
+    "raise": 0.09530300642567315
+  },
+  "s_median": 0.547619,
+  "share_half_pot": 0.1148381563681783,
+  "share_full_pot": 0.09043453374939735,
+  "share_over_1_5": 0.02844673228731237,
+  "sites": {
+    "PokerStars": 945454,
+    "iPoker": 487132,
+    "PartyPoker": 284546,
+    "Ongame": 157704,
+    "Absolute": 146833,
+    "FullTilt": 116784
+  },
+  "calls_missing_by_site": {
+    "Absolute": 0.0,
+    "FullTilt": 0.0001615956415346969,
+    "Ongame": 0.0,
+    "PartyPoker": 0.0,
+    "PokerStars": 2.735544017638788e-06,
+    "iPoker": 1.0
+  },
+  "hands_total": 21606087,
+  "trend_fold": {
+    "slope": 0.0002127941099660073,
+    "se": 0.0011155962584165537,
+    "p": 0.8487255905360537,
+    "q_bh": 0.8487255905360537
+  },
+  "trend_win": {
+    "slope": -0.0034315458189746566,
+    "se": 0.00173434369311794,
+    "p": 0.04786278865458568,
+    "q_bh": 0.04951322964267484
+  },
+  "volume_trend_fold": {
+    "slope": 0.02882192800301807,
+    "se": 0.0010632515620614183,
+    "p": 8.066570528497863e-162
+  },
+  "n_tests": 30,
+  "n_reject_bh": 29,
+  "n_reject_bonf": 28,
+  "pooled_fold": {
+    "gap": 0.1667221114993463,
+    "se": 0.0006237487321289271,
+    "p": 0.0
+  },
+  "pooled_win": {
+    "gap": 0.15264057076241586,
+    "se": 0.0009621080669067968,
+    "p": 0.0
+  },
+  "mean_ev_bluff": 0.272771314547479,
+  "mean_ev_call": 0.2683291274758463,
+  "empirical_bayes": {
+    "players": 10444,
+    "decisions": 543707,
+    "median_n": 35.0,
+    "prior_a": 18.45981081763966,
+    "prior_b": 14.812622413361044,
+    "prior_mean": 0.5548079603760455,
+    "prior_sd": 0.08489313414039786,
+    "alpha_mean": 0.36184303198227574,
+    "share_overfold_95": 0.9304864036767522,
+    "share_underfold_95": 9.574875526618154e-05,
+    "raw_sd": 0.12058780229399946,
+    "post_sd": 0.06252362436123518
+  },
+  "robustness": {
+    "fold_gap_no_short_stacks": 0.16896266825568143,
+    "fold_gap_no_ipoker": 0.16560394538818599,
+    "calls_with_rake": 170143,
+    "median_rake_share_of_final_pot": 0.03703702057613901,
+    "win_gap_rake_adjusted": 0.10791053783322702,
+    "win_gap_same_rows_no_rake": 0.12881379672957924
+  },
+  "pluribus": {
+    "pluribus_decides": {
+      "n": 254,
+      "fold_rate": 0.48031496062992124,
+      "alpha": 0.4119276901084477,
+      "fold_ci": [
+        0.41962508186893394,
+        0.541591395707102
+      ],
+      "calls": 99,
+      "win_rate": 0.35353535353535354,
+      "beta": 0.2787072309150436,
+      "win_ci": [
+        0.26644852931138896,
+        0.45156402775898485
+      ],
+      "median_s": 0.74899
+    },
+    "pros_decide": {
+      "n": 1350,
+      "fold_rate": 0.5896296296296296,
+      "alpha": 0.4200958647084395,
+      "fold_ci": [
+        0.5631716298025666,
+        0.6155789900896633
+      ],
+      "calls": 438,
+      "win_rate": 0.4075342465753425,
+      "beta": 0.2857431799697017,
+      "win_ci": [
+        0.36251391076071704,
+        0.4541624142355958
+      ],
+      "median_s": 0.7496
+    }
+  }
+}

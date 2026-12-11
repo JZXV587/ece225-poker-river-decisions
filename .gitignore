@@ -1,0 +1,6 @@
+# Raw hand histories are large; see README for how to download them.
+data/raw/
+*.zip
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
